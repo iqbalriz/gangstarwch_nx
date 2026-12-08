@@ -164,8 +164,6 @@ If something goes wrong, `debug.log` and `crash.log` are written next to `config
 
 The "more games" screen and the web links are switched off: the game's Java side answers as the full game on a phone with no network.
 
-The frame rate does not show in SaltyNX's overlays (Status Monitor): this release leaves SaltyNX out.
-
 ---
 
 ## Building from Source
